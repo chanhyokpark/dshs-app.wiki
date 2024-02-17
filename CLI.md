@@ -1,0 +1,1 @@
+자세한 내용은 [GitHub 레포지토리](https://github.com/chanhyokpark/dshs-app-cli) 참고
